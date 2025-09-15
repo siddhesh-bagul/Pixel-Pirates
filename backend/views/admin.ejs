@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+	integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="/styles/admin.css">
+	<title>Document</title>
+</head>
+<body>
+	<div class="small-sidebar">
+		<i class="fa-solid fa-bars"></i>
+	</div>
+	<div class="sidebar">
+		<div class="heading">
+			<h1>Pixel pirates</h1>
+			<i class="fa-solid fa-xmark"></i>
+		</div>
+		<div class="all-options">
+			<hr>
+			<div class="adminName">
+				<div>
+					<img src="/images/admin-logo.png">
+				</div>
+				<h3><%= name %></h3>
+			</div>
+			<hr>
+			<div class="options">
+				<i class="fa-solid fa-house"></i>
+				<p>home</p>
+			</div>
+			<div class="options">
+				<i class="fa-solid fa-book"></i>
+				<p>Curriculum</p>
+			</div>
+			<div class="options">
+				<i class="fa-solid fa-users"></i>
+				<p>Users</p>
+			</div>
+			<div class="options">
+				<i class="fa-solid fa-chart-line"></i>
+				<p>Anatylics</p>
+			</div>
+			<div class="options">
+				<i class="fa-solid fa-gear"></i>
+				<p>settings</p>
+			</div>
+			<div class="options op-logout">
+				<i class="fa-solid fa-arrow-right-from-bracket"></i>
+				<p>logout</p>
+			</div>
+		</div>
+	</div>
+	<div class="main">
+		<div class="heading-row">
+			<div class="heading-row-text">
+				<h1>Admin Dashboard</h1>
+				<p>Welcome back! Here's what happing in your school</p>
+			</div>
+			<div>
+				<button>Quick action</button>
+			</div>
+		</div>
+	</div>
+
+
+	<script src="/javascripts/admin.js"></script>
+</body>
+</html>
