@@ -1,10 +1,11 @@
 let sideBar = document.querySelector(".sidebar");
-let smallSideBar = document.querySelector(".small-sideBar");
-let xmark = document.querySelector(".xmark");
+let smallSideBar = document.querySelector(".small-sidebar");
+let xmark = document.querySelector(".fa-xmark");
 
-smallSideBar.addEventListener("clicked", (evt) =>{
+smallSideBar.addEventListener("click", (evt) =>{
+	console.log("clicked");
 	sideBar.classList.toggle("left-display");
 });
-xmark.addEventListener("clicked", (evt) =>{
+xmark.addEventListener("click", (evt) =>{
 	sideBar.classList.toggle("left-display");
 });
